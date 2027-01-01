@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A question for you</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="fx"></canvas>
+<main id="intro" class="card">
+<div class="emoji">🎆</div>
+<h1>Happy New Year, <span>Sir Romel</span>!</h1>
+<p class="msg">I have a little question for you 😊</p>
+<button id="next" class="btn next">Next ›</button>
+</main>
+<main id="ask" class="card" hidden>
+<div class="emoji">📝</div>
+<h1>I will give you <span>uno</span> grade in my subject</h1>
+<p id="msg" class="msg">Choose wisely 😏</p>
+<div class="btns" id="btns">
+<button id="yes" class="btn yes">Yes</button>
+<button id="no" class="btn no">No</button>
+</div>
+<p class="tries" id="tries" hidden></p>
+</main>
+<main id="done" class="card" hidden>
+<div class="emoji">🎉</div>
+<h1>UNO!</h1>
+<div class="grade">1.00</div>
+<p class="msg">Congratulations! Grade unlocked 🥳</p>
+</main>
+<script src="script.js"></script>
+</body></html>
